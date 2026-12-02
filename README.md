@@ -69,6 +69,13 @@ Everything a manager needs to do happens here, without opening Shopify's admin.
 
 ![The order's card and its waybill](images/waybill.png)
 
+- **Order stages, the way Ukrainian shops work.** New → Confirmed → Shipped → Received, or Returned, with a tab and
+  a count for each. A waybill ships the order; Nova Poshta's statuses mark it received (cash on delivery then
+  counts as paid) or returned, and the shipment shows in Shopify as fulfilled, then delivered.
+- **Working with orders, not just reading them.** Change an order's items or its recipient and branch before it
+  ships, see the buyer's earlier orders and returns, tick several orders to confirm them, make their waybills,
+  print all their labels in one PDF or mark them paid, and take an order by phone in the same form.
+
 It works on a phone too.
 
 <p><img src="images/dashboard-phone.png" width="300" alt="The dashboard on a phone"> <img src="images/checkout-phone.png" width="300" alt="The checkout on a phone"></p>
