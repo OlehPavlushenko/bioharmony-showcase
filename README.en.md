@@ -14,6 +14,10 @@ orders and wins back the buyers who didn't finish.
 The store and the dashboard are in Ukrainian. The dashboard's demo shows made-up orders with masked contacts and
 can't change anything. Both run on free hosting, so the first visit can take up to a minute to wake up.
 
+[![Video: the store, the checkout and the dashboard in a minute and a half](media/teaser.gif)](media/walkthrough.mp4)
+
+**[Video, 1:28](media/walkthrough.mp4)** (Ukrainian captions): a product, the checkout with Nova Poshta, "call me back", the manager's dashboard.
+
 > The source code is private. It is available on request for a review: get in touch on
 > [LinkedIn](https://www.linkedin.com/in/oleh-pavlushenko-415a5115b/).
 
